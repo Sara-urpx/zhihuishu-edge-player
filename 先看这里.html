@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智慧树新形态课程连播 · Edge 使用教程</title>
+  <style>
+    :root { color-scheme: light; font-family: "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif; color:#172b38; background:#f4f7fa; }
+    body { margin:0 auto; max-width:810px; padding:32px 18px 48px; line-height:1.72; }
+    header { border-bottom:2px solid #c4d7e4; padding-bottom:17px; margin-bottom:23px; }
+    h1 { font-size:clamp(1.65rem,4vw,2.1rem); line-height:1.3; margin:0 0 10px; }
+    h2 { font-size:1.15rem; margin:0 0 10px; }
+    p { margin:0 0 10px; }
+    section { background:#fff; border:1px solid #dbe5ed; margin-bottom:14px; border-radius:12px; padding:18px 20px; }
+    ol { margin:0; padding-left:1.6em; }
+    li + li { margin-top:7px; }
+    code { font-family:Consolas,monospace; padding:2px 5px; background:#e9f2f7; border-radius:4px; overflow-wrap:anywhere; }
+    strong { color:#123e5b; }
+    .context { color:#496474; margin-bottom:0; }
+    dl, dd { margin:0; }
+    dt { font-weight:650; margin-top:10px; }
+    dt:first-child { margin-top:0; }
+    footer { color:#496474; font-size:.9rem; margin-top:22px; }
+    a { color:#145787; text-underline-offset:.18em; }
+    nav { display:flex; flex-wrap:wrap; gap:6px 20px; margin-top:14px; font-size:.94rem; }
+    h2 { color:#104363; }
+    .badge { color:#006c62; font-weight:700; font-size:.86rem; letter-spacing:.05em; }
+    .example { border-left:4px solid #05846f; background:#edf8f5; margin:14px 0; padding:12px 16px; border-radius:0 7px 7px 0; }
+    .example p:last-child { margin:0; }
+    .sample { font-size:.94rem; background:white; padding:8px 10px; border:1px solid #a5b4bd; border-radius:7px; width:fit-content; margin-top:6px; }
+    .sample b,kbd { display:inline-block; padding:1px 7px; border:1px solid #8299aa; border-radius:5px; background:white; font-weight:500; }
+    .sample small { display:block; font-size:.93em; color:#315461; padding-top:3px; }
+    dd { color:#375465; }
+    @media (max-width:520px) { section { padding:16px 13px; } body { padding:18px 10px; } .example { padding:10px; } }
+    @media print { :root { background:white; } body { padding:0; } section { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <p class="badge">WINDOWS　/　MICROSOFT EDGE　·　1.5.3</p>
+    <h1>智慧树新形态课程连播</h1>
+    <p class="context">仅必学 · 片段优先 · 本地扩展，已内含 OCS v5.8.1。无需另装篡改猴或其他脚本。</p>
+    <nav aria-label="教程目录"><a href="#install">首次安装</a><a href="#update">升级</a><a href="#watch">开始与停止</a><a href="#dual">双窗口</a><a href="#retry">超时重试</a><a href="#check">常见问题</a><a href="#remove">卸载</a></nav>
+  </header>
+
+  <section aria-labelledby="install">
+    <h2 id="install">安装到 Edge</h2>
+    <ol>
+      <li>右键 ZIP，选择<strong>「全部解压缩」</strong>。把解压文件夹放在方便长期保留的位置。</li>
+      <li>在 Edge 地址栏输入 <code>edge://extensions</code>，按回车打开扩展管理。</li>
+      <li>打开左下角<strong>「开发人员模式」</strong>，点页面上的<strong>「加载解压缩的扩展」</strong>。</li>
+      <li>选择本压缩包解压后的 <code>extension</code> 文件夹。该文件夹里有 <code>manifest.json</code>。点<strong>「选择文件夹」</strong>。</li>
+      <li>确认扩展列表显示<strong>「OCS v5.8.1（智慧树新形态）」</strong>，版本为 <strong>1.5.3</strong>，且开关已开启。接着按<a href="#watch">开始连播</a>操作。</li>
+    </ol>
+    <div class="example">
+      <p><strong>选到哪一层？</strong> 打开解压后的文件夹，找到和「先看这里.html」并排的 <code>extension</code>。在 Edge 弹出的文件夹选择窗口里进入这一层，再点「选择文件夹」。</p>
+      <p>可在资源管理器里核对 <code>extension → manifest.json</code>。选文件夹弹窗可能只显示子目录，看起来是空的也正常。安装后请保留该文件夹，移动位置后需要重新加载。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="update">
+    <h2 id="update">从旧版更新</h2>
+    <p>在每个正在运行的课程页点「停止 OCS」。打开 <code>edge://extensions</code>，关掉旧版 OCS 的开关。如果装过篡改猴版 OCS，也请停用其中的同类脚本。解压新版到单独的文件夹，按上面的步骤加载新版 <code>extension</code>。确认只有一版启用，刷新各课程页再启动。要恢复旧版时，先停用新版。</p>
+  </section>
+
+  <section aria-labelledby="watch">
+    <h2 id="watch">开始连播</h2>
+    <ol>
+      <li>在 Edge 登录自己的智慧树账号，从课程目录进入<strong>「新形态课程」</strong>的知识点学习页。地址应以 <code>https://ai-smart-course-student-pro.zhihuishu.com/learnPage/</code> 开头。</li>
+      <li>如果课程页在安装前就打开了，先按 <kbd>F5</kbd> 刷新一次。到<strong>「切换学习资源」</strong>，打开希望开始的知识点。</li>
+      <li>确认左下角有<strong>「仅必学 · 片段优先 · 1.5.3」</strong>，点<strong>「运行 OCS v5.8.1」</strong>。从当前知识点开始，脚本按目录向后检查未完成的必学资源。若要从头检查，先打开第一个知识点。</li>
+      <li>停止时点左下角的<strong>「停止 OCS」</strong>，课程页会刷新。</li>
+    </ol>
+    <div class="example">
+      <strong>运行后的左下角示意</strong>
+      <div class="sample"><b>停止 OCS</b>　仅必学 · 片段优先 · 1.5.3<small>片段播放中 00:30:04 - 00:41:07 · 示例视频.mp4</small></div>
+    </div>
+    <p>例如，绿色时段是 <strong>30:04 到 41:07</strong>，扩展会点击时段跳转，播到 41:07 即暂停，等待网站保存。已经在这段内就接着播。没有时段或时段一直全零且视频有时长时，按整条必学视频播放。</p>
+    <p>必学 PPT 等课件会逐份打开，等平台确认完成再继续。当前知识点的必学资源处理完后，按左侧目录向后切换。已完成、选学和推荐内容会跳过。到目录末尾后，想检查前面漏掉的内容，请停止后选中较早的知识点再运行。</p>
+    <p class="context">看资源卡片上的百分比或「已完成」以及目录里的「必学」计数。播放器下方的「知识点最高掌握度」是另一项指标。扩展不修改学习记录，也不会替你处理验证、测验或考试。</p>
+  </section>
+  <section aria-labelledby="dual">
+    <h2 id="dual">两个窗口一起用</h2>
+    <ol>
+      <li>用 <kbd>Ctrl</kbd> + <kbd>N</kbd> 新建另一个 Edge 窗口，分别打开两门不同课程。并排显示或各放一块屏幕，让每个窗口都显示课程页，避免最小化、切走标签页或电脑休眠。</li>
+      <li>分别点「运行 OCS」，观察两个页面左下角的提示和播放器时间。看到「停止 OCS」说明已启动。若在打开 PPT，请看课件完成标记。</li>
+      <li>启动、停止和重试按标签页分别记录。一个窗口重试时，另一个窗口不会被它刷新。音量、倍速等同站设置可能共享。扩展通过页面控件操作，不移动系统鼠标。</li>
+    </ol>
+    <p class="context" style="margin-top:10px">双开能否同时记入进度取决于平台和课程规则。若提示账号冲突或进度不更新，保留一个窗口核对。请遵守课程要求。</p>
+  </section>
+  <section aria-labelledby="retry">
+    <h2 id="retry">超时后会怎样？</h2>
+    <p>绿色时段跳转约 9 秒仍未成功，或首次等待约 1 分钟仍未加载可用播放器且没有正在播放的视频，左下角会显示重试倒计时。倒计时结束后，只刷新当前标签页并重新检查未完成的必学资源。</p>
+    <p>同一资源连续失败时，刷新前依次等 <strong>2 秒、8 秒、30 秒、90 秒</strong>，之后每次等 5 分钟。若提前定位成功，取消本次刷新。浏览器报告离线时等待联网，有课程弹窗时请先处理。</p>
+    <p>点「停止 OCS」可取消本页重试。刷新后若网站没有保留上次播放位置，视频可能从绿色时段起点重新播放。若多次刷新仍然失败，先停止，手动检查该视频能否加载并点击绿色时段。</p>
+  </section>
+
+  <section aria-labelledby="check">
+    <h2 id="check">常见问题</h2>
+    <dl>
+      <dt>看不到「运行 OCS」</dt>
+      <dd>检查扩展开关、页面地址和登录状态，再刷新课程页。此包适配上面的新形态课程学习地址。</dd>
+      <dt>已播完，但一直没切换</dt>
+      <dd>查看左下角状态。脚本可能在等待播放器恢复、课程弹窗关闭，或者正在打开下一节。「必学 3/3」表示本节必学资源已完成，脚本会继续检查后续知识点。</dd>
+      <dt>PPT 已打开，还在等待</dt>
+      <dd>脚本会等待 15 秒，若仍未显示「已完成」，会刷新一次核对。若仍未确认，请检查提示中的课件能否打开并查看完成状态，处理后重新启动。无法确认属于必学的卡片不会自动打开。</dd>
+      <dt>已选中下一条，但画面没动</dt>
+      <dd>保持 Edge 窗口和课程标签页可用。如果浏览器要求手动播放，点一次网页播放器的播放键。遇到登录提示或课程弹窗时，按页面提示处理。若仍停住，截图时带上左下角状态和该节的视频卡片。</dd>
+      <dt>视频播完了，卡片百分比还有差额</dt>
+      <dd>片段结束后脚本等待智慧树保存。若尚未显示「已完成」，会刷新一次并核对记录。仍未完成时会暂停并提示，避免重复播放。时段无效也会暂停。学习进度以智慧树卡片为准。</dd>
+      <dt>绿色时段的起止时间都是零</dt>
+      <dd>播放器确认有时长，且起止时间持续显示为零时，按未指定片段处理，正常播放整条必学视频。如果之后有有效时段显示，脚本会切换到该时段。</dd>
+      <dt>为什么提示「已暂停」却没有继续刷新？</dt>
+      <dd>自动重试用于播放器加载或定位超时。若课件、片段刷新核对后仍无完成标记，或时段起止颠倒、超出视频长度，请先检查卡片和提示，手动处理后停止再启动。单纯重复刷新不会让平台增加记录。</dd>
+      <dt>有多个视频助手同时运行</dt>
+      <dd>先停用同一课程页面上的其他连播助手，再刷新课程页启动本扩展。</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="remove">
+    <h2 id="remove">权限与卸载</h2>
+    <p>这是基于 OCS 的第三方本地扩展。只在上面列出的智慧树学习页加载，使用浏览器存储保存设置和运行状态。分享包不含账号或登录凭据。请只加载来源可信的文件。如果设备由学校或单位管理且禁止加载本地扩展，请联系管理员。</p>
+    <p>先在各页停止运行，再到 <code>edge://extensions</code> 找到对应扩展，关闭开关或选择「删除」，刷新课程页。移除扩展后即可删除解压文件夹。</p>
+  </section>
+  <footer>
+    <p><a href="#top">回到顶部 ↑</a></p>
+    <p>本地版本在 OCS 的基础上适配了跨知识点续播和视频结束检测。原始许可证见 <a href="extension/OCS-LICENSE.txt">OCS-LICENSE.txt</a>。</p>
+    <p><a href="https://github.com/ocsjs/ocsjs/releases/tag/5.8.1">OCS GitHub 发布页</a> · <a href="https://learn.microsoft.com/zh-cn/microsoft-edge/extensions/getting-started/extension-sideloading">Microsoft Edge 本地安装说明</a></p>
+  </footer>
+</body>
+</html>
+

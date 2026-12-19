@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "OCS v5.8.1（智慧树新形态）",
+  "version": "1.5.3",
+  "description": "智慧树新形态课程仅必学，视频优先按绿色讲解片段播放。基于 OCS v5.8.1。",
+  "permissions": ["storage"],
+  "background": { "service_worker": "continuation.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://ai-smart-course-student-pro.zhihuishu.com/learnPage/*"],
+      "js": ["continuation-bridge.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://ai-smart-course-student-pro.zhihuishu.com/learnPage/*"],
+      "js": ["ocs-edge.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
+
+
